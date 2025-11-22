@@ -1,0 +1,12 @@
+/data*
+/Data Files
+*back*
+/bin/
+/ACCOUNTS.txt
+/*.jar
+/*.iml
+*.iml
+log.txt
+log.txt.*
+*.zip
+/*.theme
